@@ -4,7 +4,7 @@ ExternalProject_Add(libass
         freetype2
         fribidi
         libiconv
-        fontconfig
+        #fontconfig
         libunibreak
     GIT_REPOSITORY https://github.com/libass/libass.git
     SOURCE_DIR ${SOURCE_LOCATION}
@@ -16,7 +16,8 @@ ExternalProject_Add(libass
         --cross-file=${MESON_CROSS}
         --buildtype=release
         --default-library=static
-        -Dfontconfig=enabled
+        #-Dfontconfig=enabled
+        -Dfontconfig=disabled
         -Ddirectwrite=enabled
         -Dasm=enabled
         -Dlibunibreak=enabled
